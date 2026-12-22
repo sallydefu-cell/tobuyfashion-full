@@ -1,1 +1,45 @@
-{"products":[{"name":"Bracelets","description":"","image":""},{"name":"Bracelets","description":"","image":""},{"name":"Bracelets","description":"","image":""},{"name":"Bracelets","description":"","image":""},{"name":"Bracelets","description":"","image":""},{"name":"Bracelets","description":"","image":""},{"name":"Earrings","description":"","image":""},{"name":"Earrings","description":"","image":""},{"name":"Earrings","description":"","image":""},{"name":"Earrings","description":"","image":""},{"name":"Earrings","description":"","image":""},{"name":"Earrings","description":"","image":""},{"name":"Necklaces","description":"","image":""},{"name":"Necklaces","description":"","image":""},{"name":"Necklaces","description":"","image":""},{"name":"Necklaces","description":"","image":""},{"name":"Necklaces","description":"","image":""},{"name":"Necklaces","description":"","image":""},{"name":"Rings","description":"","image":""},{"name":"Rings","description":"","image":""},{"name":"Rings","description":"","image":""},{"name":"Rings","description":"","image":""},{"name":"Rings","description":"","image":""},{"name":"Rings","description":"","image":""},{"name":"Hair Accessories","description":"","image":""},{"name":"Hair Accessories","description":"","image":""},{"name":"Hair Accessories","description":"","image":""},{"name":"Hair Accessories","description":"","image":""},{"name":"Hair Accessories","description":"","image":""},{"name":"Hair Accessories","description":"","image":""},{"name":"Jewelry Sets","description":"","image":""},{"name":"Jewelry Sets","description":"","image":""},{"name":"Jewelry Sets","description":"","image":""},{"name":"Jewelry Sets","description":"","image":""},{"name":"Jewelry Sets","description":"","image":""},{"name":"Jewelry Sets","description":"","image":""}]}
+{
+  "products": [
+    {"name":"Necklaces","image":"assets/uploads/58.jpg","category":"necklaces"},
+    {"name":"Necklaces","image":"","category":"necklaces"},
+    {"name":"Necklaces","image":"","category":"necklaces"},
+    {"name":"Necklaces","image":"","category":"necklaces"},
+    {"name":"Necklaces","image":"","category":"necklaces"},
+    {"name":"Necklaces","image":"","category":"necklaces"},
+
+    {"name":"Earrings","image":"","category":"earrings"},
+    {"name":"Earrings","image":"","category":"earrings"},
+    {"name":"Earrings","image":"","category":"earrings"},
+    {"name":"Earrings","image":"","category":"earrings"},
+    {"name":"Earrings","image":"","category":"earrings"},
+    {"name":"Earrings","image":"","category":"earrings"},
+
+    {"name":"Bracelets","image":"","category":"bracelets"},
+    {"name":"Bracelets","image":"","category":"bracelets"},
+    {"name":"Bracelets","image":"","category":"bracelets"},
+    {"name":"Bracelets","image":"","category":"bracelets"},
+    {"name":"Bracelets","image":"","category":"bracelets"},
+    {"name":"Bracelets","image":"","category":"bracelets"},
+
+    {"name":"Rings","image":"","category":"rings"},
+    {"name":"Rings","image":"","category":"rings"},
+    {"name":"Rings","image":"","category":"rings"},
+    {"name":"Rings","image":"","category":"rings"},
+    {"name":"Rings","image":"","category":"rings"},
+    {"name":"Rings","image":"","category":"rings"},
+
+    {"name":"Hair Accessories","image":"","category":"hair accessories"},
+    {"name":"Hair Accessories","image":"","category":"hair accessories"},
+    {"name":"Hair Accessories","image":"","category":"hair accessories"},
+    {"name":"Hair Accessories","image":"","category":"hair accessories"},
+    {"name":"Hair Accessories","image":"","category":"hair accessories"},
+    {"name":"Hair Accessories","image":"","category":"hair accessories"},
+
+    {"name":"Jewelry Sets","image":"","category":"jewelry sets"},
+    {"name":"Jewelry Sets","image":"","category":"jewelry sets"},
+    {"name":"Jewelry Sets","image":"","category":"jewelry sets"},
+    {"name":"Jewelry Sets","image":"","category":"jewelry sets"},
+    {"name":"Jewelry Sets","image":"","category":"jewelry sets"},
+    {"name":"Jewelry Sets","image":"","category":"jewelry sets"}
+  ]
+}
